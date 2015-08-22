@@ -9,7 +9,9 @@ name: <str, name of building>
 mk: <int, mk>
 size: <dict>
   x: <int, length in blocks x16>
+  y: <int, height in blocks>
   z: <int, length in blocks x16>
+depth: <int, blocks below ground level to start>
 octree: <str, path to octree>
 block_map:
   <str, MC block name>: <int, octree id>
