@@ -15,6 +15,8 @@ Goals consist of a list of requirements that must be satisfied to start resolvin
 
 _Note, for now, requirements will get unclaimed when the goal gets child goals._
 
+_Note2, variable requirement needs to go kinda.  VariableRequirement shouldn't change variables.  Either get rid of it or change it to add utility functions to Requirements._
+
 ### Child Goals
 When a goal gets resolved, its requirements and checked if they can be readily claimed.  Any of them that can't be claimed will be used to pick child goals.  These child goals can be added and removed while the goal is being resolved (_Note, I use resolve to mean 2 things, resolving the needed child goals, and running all actions and achieving the results_).
 
